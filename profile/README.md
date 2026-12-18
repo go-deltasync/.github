@@ -27,12 +27,14 @@ as a single static binary **and** an importable Go package, and is held to
 | Repo | What it is | Interoperates with |
 |------|------------|--------------------|
 | [**chunk**](https://github.com/go-deltasync/chunk) | content-defined chunking: cuts a stream where the bytes say, not where a counter does | [bita](https://github.com/go-deltasync/bita), whose hashes and boundary test these are |
+| [**seqdiff**](https://github.com/go-deltasync/seqdiff) | edit scripts for any sequence: Myers, patience and weighted alignment | no wire format to match; checked against a dynamic-programming oracle |
 
-It has no row in the table above, and no command, which is why it is here
-instead: the principle below says every **tool** is both a command and a library,
-and chunk is only the second half. It was bita's chunker, living where nothing
-else could reach it; [`go-crdt`](https://github.com/go-crdt/crdt)'s blob store
-now takes `chunk.Cut` directly.
+Neither has a row in the table above, and neither has a command, which is why
+they are here instead: the principle below says every **tool** is both a command
+and a library, and these are only the second half. chunk was bita's chunker,
+living where nothing else could reach it; [`go-crdt`](https://github.com/go-crdt/crdt)'s
+blob store now takes `chunk.Cut` directly. seqdiff has no wire format to match:
+it is checked against an independent dynamic-programming oracle instead.
 
 ## Principles
 
