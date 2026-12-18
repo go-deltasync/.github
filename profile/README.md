@@ -21,6 +21,7 @@ as a single static binary **and** an importable Go package, and is held to
 | [**zchunk**](https://github.com/go-deltasync/zchunk) | content-defined chunked container + HTTP-Range delta | zchunk (Fedora/DNF) |
 | [**vcdiff**](https://github.com/go-deltasync/vcdiff) | VCDIFF (RFC 3284) delta encode/decode | xdelta3 |
 | [**bita**](https://github.com/go-deltasync/bita) | differential file synchronization over HTTP (`.cba` archives) | [oll3/bita](https://github.com/oll3/bita) |
+| [**seqdiff**](https://github.com/go-deltasync/seqdiff) | edit scripts for any sequence: Myers, patience and weighted alignment | GNU diff |
 
 ## A library the tools share
 
